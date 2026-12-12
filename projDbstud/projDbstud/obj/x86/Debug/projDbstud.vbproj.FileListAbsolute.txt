@@ -1,0 +1,12 @@
+D:\Personal\Yashvi\sem 4\VB programs\VB\projDbstud\projDbstud\bin\Debug\stud.mdf
+D:\Personal\Yashvi\sem 4\VB programs\VB\projDbstud\projDbstud\bin\Debug\stud_log.ldf
+D:\Personal\Yashvi\sem 4\VB programs\VB\projDbstud\projDbstud\bin\Debug\projDbstud.exe.config
+D:\Personal\Yashvi\sem 4\VB programs\VB\projDbstud\projDbstud\bin\Debug\projDbstud.exe
+D:\Personal\Yashvi\sem 4\VB programs\VB\projDbstud\projDbstud\bin\Debug\projDbstud.pdb
+D:\Personal\Yashvi\sem 4\VB programs\VB\projDbstud\projDbstud\bin\Debug\projDbstud.xml
+D:\Personal\Yashvi\sem 4\VB programs\VB\projDbstud\projDbstud\obj\x86\Debug\projDbstud.Form1.resources
+D:\Personal\Yashvi\sem 4\VB programs\VB\projDbstud\projDbstud\obj\x86\Debug\projDbstud.Resources.resources
+D:\Personal\Yashvi\sem 4\VB programs\VB\projDbstud\projDbstud\obj\x86\Debug\projDbstud.vbproj.GenerateResource.Cache
+D:\Personal\Yashvi\sem 4\VB programs\VB\projDbstud\projDbstud\obj\x86\Debug\projDbstud.exe
+D:\Personal\Yashvi\sem 4\VB programs\VB\projDbstud\projDbstud\obj\x86\Debug\projDbstud.xml
+D:\Personal\Yashvi\sem 4\VB programs\VB\projDbstud\projDbstud\obj\x86\Debug\projDbstud.pdb

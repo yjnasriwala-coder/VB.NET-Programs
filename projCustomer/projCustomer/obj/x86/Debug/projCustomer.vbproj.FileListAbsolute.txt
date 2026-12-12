@@ -1,0 +1,16 @@
+D:\Personal\Yashvi\sem 4\VB programs\VB\projCustomer\projCustomer\bin\Debug\projCustomer.exe.config
+D:\Personal\Yashvi\sem 4\VB programs\VB\projCustomer\projCustomer\bin\Debug\Database1.mdf
+D:\Personal\Yashvi\sem 4\VB programs\VB\projCustomer\projCustomer\bin\Debug\Database1_log.ldf
+D:\Personal\Yashvi\sem 4\VB programs\VB\projCustomer\projCustomer\bin\Debug\projCustomer.exe
+D:\Personal\Yashvi\sem 4\VB programs\VB\projCustomer\projCustomer\bin\Debug\projCustomer.pdb
+D:\Personal\Yashvi\sem 4\VB programs\VB\projCustomer\projCustomer\bin\Debug\projCustomer.xml
+D:\Personal\Yashvi\sem 4\VB programs\VB\projCustomer\projCustomer\obj\x86\Debug\projCustomer.frmCustomer.resources
+D:\Personal\Yashvi\sem 4\VB programs\VB\projCustomer\projCustomer\obj\x86\Debug\projCustomer.Resources.resources
+D:\Personal\Yashvi\sem 4\VB programs\VB\projCustomer\projCustomer\obj\x86\Debug\projCustomer.vbproj.GenerateResource.Cache
+D:\Personal\Yashvi\sem 4\VB programs\VB\projCustomer\projCustomer\obj\x86\Debug\projCustomer.exe
+D:\Personal\Yashvi\sem 4\VB programs\VB\projCustomer\projCustomer\obj\x86\Debug\projCustomer.xml
+D:\Personal\Yashvi\sem 4\VB programs\VB\projCustomer\projCustomer\obj\x86\Debug\projCustomer.pdb
+D:\Personal\Yashvi\BCA\sem 4\VB programs\VB\projCustomer\projCustomer\bin\Debug\projCustomer.exe.config
+D:\Personal\Yashvi\BCA\sem 4\VB programs\VB\projCustomer\projCustomer\obj\x86\Debug\projCustomer.exe
+D:\Personal\Yashvi\BCA\sem 4\VB programs\VB\projCustomer\projCustomer\obj\x86\Debug\projCustomer.xml
+D:\Personal\Yashvi\BCA\sem 4\VB programs\VB\projCustomer\projCustomer\obj\x86\Debug\projCustomer.pdb

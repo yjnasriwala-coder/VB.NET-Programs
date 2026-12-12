@@ -1,0 +1,12 @@
+D:\Personal\Yashvi\sem 4\VB programs\VB\projMaster\projMaster\bin\Debug\Master.mdf
+D:\Personal\Yashvi\sem 4\VB programs\VB\projMaster\projMaster\bin\Debug\Master_log.ldf
+D:\Personal\Yashvi\sem 4\VB programs\VB\projMaster\projMaster\bin\Debug\projMaster.exe.config
+D:\Personal\Yashvi\sem 4\VB programs\VB\projMaster\projMaster\bin\Debug\projMaster.exe
+D:\Personal\Yashvi\sem 4\VB programs\VB\projMaster\projMaster\bin\Debug\projMaster.pdb
+D:\Personal\Yashvi\sem 4\VB programs\VB\projMaster\projMaster\bin\Debug\projMaster.xml
+D:\Personal\Yashvi\sem 4\VB programs\VB\projMaster\projMaster\obj\x86\Debug\projMaster.Form1.resources
+D:\Personal\Yashvi\sem 4\VB programs\VB\projMaster\projMaster\obj\x86\Debug\projMaster.Resources.resources
+D:\Personal\Yashvi\sem 4\VB programs\VB\projMaster\projMaster\obj\x86\Debug\projMaster.vbproj.GenerateResource.Cache
+D:\Personal\Yashvi\sem 4\VB programs\VB\projMaster\projMaster\obj\x86\Debug\projMaster.exe
+D:\Personal\Yashvi\sem 4\VB programs\VB\projMaster\projMaster\obj\x86\Debug\projMaster.xml
+D:\Personal\Yashvi\sem 4\VB programs\VB\projMaster\projMaster\obj\x86\Debug\projMaster.pdb
